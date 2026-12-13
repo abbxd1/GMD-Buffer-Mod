@@ -36,7 +36,7 @@ jobs:
           # the last commit before the 5.11.2 release, and build the matching
           # Codegen from source. Remove both lines once Geode publishes the
           # next stable release.
-          bindings-ref: 1605f500d053f8de122bf5c7dc6d17c24866e02e
+          bindings-ref: c6ebc0888048bebfb55dabb91b9676604317208e
           configure-args: -DSKIP_BUILDING_CODEGEN=OFF
 
   package:
